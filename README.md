@@ -1,5 +1,5 @@
 ## EPFL Battle Labs
-
+*Team project (4 people). I built the entire frontend and added the teleportation and invisibility powers.*
 
 ## Description
 EPFL Battle labs is a game created as part of the Unguided Lab of CS-214 course in the fall semester 2025. 
