@@ -31,7 +31,7 @@ http://localhost:8080
 ```
 
 ## Usage
-Once the game has started and you've connected to port 8080 in your web browser, you can start a game by clicking on the EPFL Battle Lab image. The party owner has to instantiate the players name, separating it with a coma. Here is an example of a valid instantiation:
+Once the game has started and you've connected to port 8080 in your web browser, you can start a game by clicking on the EPFL Battle Lab image. The party owner has to instantiate the players name, separating it with a comma. Here is an example of a valid instantiation:
 
 ```
 Player1,Player2,Player3,Player4
